@@ -1,0 +1,14 @@
+C:\trabajos sena 2026\Clases C#\C# Trabajo 3\control-iterativo\obj\Debug\net8.0\control-iterativo.GeneratedMSBuildEditorConfig.editorconfig
+C:\trabajos sena 2026\Clases C#\C# Trabajo 3\control-iterativo\obj\Debug\net8.0\control-iterativo.AssemblyInfoInputs.cache
+C:\trabajos sena 2026\Clases C#\C# Trabajo 3\control-iterativo\obj\Debug\net8.0\control-iterativo.AssemblyInfo.cs
+C:\trabajos sena 2026\Clases C#\C# Trabajo 3\control-iterativo\obj\Debug\net8.0\control-iterativo.csproj.CoreCompileInputs.cache
+C:\trabajos sena 2026\Clases C#\C# Trabajo 3\control-iterativo\bin\Debug\net8.0\control-iterativo.exe
+C:\trabajos sena 2026\Clases C#\C# Trabajo 3\control-iterativo\bin\Debug\net8.0\control-iterativo.deps.json
+C:\trabajos sena 2026\Clases C#\C# Trabajo 3\control-iterativo\bin\Debug\net8.0\control-iterativo.runtimeconfig.json
+C:\trabajos sena 2026\Clases C#\C# Trabajo 3\control-iterativo\bin\Debug\net8.0\control-iterativo.dll
+C:\trabajos sena 2026\Clases C#\C# Trabajo 3\control-iterativo\bin\Debug\net8.0\control-iterativo.pdb
+C:\trabajos sena 2026\Clases C#\C# Trabajo 3\control-iterativo\obj\Debug\net8.0\control-iterativo.dll
+C:\trabajos sena 2026\Clases C#\C# Trabajo 3\control-iterativo\obj\Debug\net8.0\refint\control-iterativo.dll
+C:\trabajos sena 2026\Clases C#\C# Trabajo 3\control-iterativo\obj\Debug\net8.0\control-iterativo.pdb
+C:\trabajos sena 2026\Clases C#\C# Trabajo 3\control-iterativo\obj\Debug\net8.0\control-iterativo.genruntimeconfig.cache
+C:\trabajos sena 2026\Clases C#\C# Trabajo 3\control-iterativo\obj\Debug\net8.0\ref\control-iterativo.dll
